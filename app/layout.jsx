@@ -36,7 +36,7 @@ export const metadata = {
     template: `%s — ${profile.name}`,
   },
   description,
-  keywords: ["Software Engineer", "Software Developer", "Frontend Developer", "React", "Next.js", "Tailwind CSS", "WordPress", "Abuja", "Nigeria", "Web Developer"],
+  keywords: ["Software Engineer", "Software Developer", "Frontend Developer", "React", "Next.js", "React Native", "Python", "Tailwind CSS", "WordPress", "Abuja", "Nigeria", "Web Developer"],
   authors: [{ name: profile.name }],
   openGraph: {
     title: `${profile.name} — ${profile.role}`,

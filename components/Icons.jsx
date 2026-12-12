@@ -12,6 +12,7 @@ import {
   SiWordpress,
   SiFigma,
   SiFramer,
+  SiPython,
 } from "react-icons/si";
 import { FaGithub, FaLinkedinIn, FaXTwitter, FaYoutube } from "react-icons/fa6";
 import { ChartColumn, CodeXml, Database, Palette, PenTool, ShieldCheck } from "lucide-react";
@@ -26,6 +27,7 @@ const tech = {
   css: SiCss3,
   node: SiNodedotjs,
   express: SiExpress,
+  python: SiPython,
   mongodb: SiMongodb,
   sql: Database,
   wordpress: SiWordpress,

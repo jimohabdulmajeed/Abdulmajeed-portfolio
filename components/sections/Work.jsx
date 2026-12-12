@@ -45,7 +45,7 @@ const PrivatePanel = ({ title, monogram, highlights, tint }) => (
 );
 
 const ProjectCard = ({ project, index }) => {
-  const { title, category, description, stack, image, live, note, tint, monogram, highlights } = project;
+  const { title, category, description, stack, image, device, live, note, tint, monogram, highlights } = project;
 
   return (
     <motion.article
@@ -70,7 +70,7 @@ const ProjectCard = ({ project, index }) => {
         {image ? (
           <Image
             src={image}
-            alt={`${title} shown on a laptop`}
+            alt={device === "phone" ? `${title} app screens shown on phones` : `${title} shown on a laptop`}
             placeholder="blur"
             sizes="(min-width: 1200px) 520px, (min-width: 768px) 46vw, 90vw"
             className="absolute left-1/2 top-[55%] h-auto w-[88%] -translate-x-1/2 -translate-y-1/2 transition-transform duration-700 ease-out-expo group-hover:-translate-y-[53%] group-hover:scale-[1.035]"
@@ -166,7 +166,7 @@ const Work = () => {
             <div
               role="group"
               aria-label="Filter projects"
-              className="flex w-full gap-1 rounded-full border border-line bg-surface p-1 shadow-card sm:inline-flex sm:w-auto"
+              className="grid w-full grid-cols-2 gap-1 rounded-[1.75rem] border border-line bg-surface p-1 shadow-card sm:inline-flex sm:w-auto sm:rounded-full"
             >
               {projectFilters.map((f) => {
                 const count = f === "All" ? projects.length : projects.filter((p) => p.category === f).length;
